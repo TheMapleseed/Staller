@@ -1,0 +1,12 @@
+{
+  "identifier": "com.example.myapp",
+  "version": "1.0.0",
+  "items": [
+    {
+      "type": "dmg",
+      "src": "payload/MyApp.dmg",
+      "dst": "/Applications/MyApp.app",
+      "app": "MyApp.app"
+    }
+  ]
+}
